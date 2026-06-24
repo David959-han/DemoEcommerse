@@ -1,0 +1,15 @@
+{
+  "segments": ["VIP", "Doimiy", "Yangi", "Uyqu"],
+  "customers": [
+    { "id": "C001", "name": "Alisher Karimov", "phone": "+998 90 123 45 67", "email": "alisher@gmail.com", "total_purchases": 12, "total_spent": 4850000, "bonus_points": 485, "segment": "VIP", "last_visit": "2025-06-20", "avatar": "AK" },
+    { "id": "C002", "name": "Malika Yusupova", "phone": "+998 91 234 56 78", "email": "malika@gmail.com", "total_purchases": 8, "total_spent": 2340000, "bonus_points": 234, "segment": "Doimiy", "last_visit": "2025-06-18", "avatar": "MY" },
+    { "id": "C003", "name": "Bobur Rahimov", "phone": "+998 93 345 67 89", "email": "bobur@mail.ru", "total_purchases": 1, "total_spent": 890000, "bonus_points": 89, "segment": "Yangi", "last_visit": "2025-06-22", "avatar": "BR" },
+    { "id": "C004", "name": "Gulnora Saidova", "phone": "+998 94 456 78 90", "email": "gulnora@gmail.com", "total_purchases": 15, "total_spent": 7200000, "bonus_points": 720, "segment": "VIP", "last_visit": "2025-06-21", "avatar": "GS" },
+    { "id": "C005", "name": "Jasur Toshmatov", "phone": "+998 95 567 89 01", "email": "jasur@gmail.com", "total_purchases": 3, "total_spent": 1200000, "bonus_points": 120, "segment": "Doimiy", "last_visit": "2025-05-15", "avatar": "JT" },
+    { "id": "C006", "name": "Nilufar Hasanova", "phone": "+998 97 678 90 12", "email": "nilufar@gmail.com", "total_purchases": 0, "total_spent": 0, "bonus_points": 0, "segment": "Yangi", "last_visit": "2025-06-23", "avatar": "NH" },
+    { "id": "C007", "name": "Sardor Mirzayev", "phone": "+998 99 789 01 23", "email": "sardor@mail.ru", "total_purchases": 22, "total_spent": 9800000, "bonus_points": 980, "segment": "VIP", "last_visit": "2025-06-19", "avatar": "SM" },
+    { "id": "C008", "name": "Zulfiya Normatova", "phone": "+998 90 890 12 34", "email": "zulfiya@gmail.com", "total_purchases": 4, "total_spent": 1560000, "bonus_points": 156, "segment": "Doimiy", "last_visit": "2025-04-10", "avatar": "ZN" },
+    { "id": "C009", "name": "Eldor Qodirov", "phone": "+998 91 901 23 45", "email": "eldor@gmail.com", "total_purchases": 1, "total_spent": 450000, "bonus_points": 45, "segment": "Yangi", "last_visit": "2025-06-15", "avatar": "EQ" },
+    { "id": "C010", "name": "Kamola Xolmatova", "phone": "+998 93 012 34 56", "email": "kamola@mail.ru", "total_purchases": 7, "total_spent": 3100000, "bonus_points": 310, "segment": "Doimiy", "last_visit": "2025-03-05", "avatar": "KX" }
+  ]
+}

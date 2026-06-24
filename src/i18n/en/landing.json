@@ -1,0 +1,127 @@
+{
+  "hero": {
+    "badge": "Next-generation retail system",
+    "headline": "Manage your store",
+    "headline_accent": "digitally",
+    "subheadline": "POS, inventory, customers, reports — all in one platform. Move from paper notebooks to a modern system.",
+    "cta_primary": "Start 14-day free trial",
+    "cta_secondary": "Watch demo",
+    "stats": {
+      "stores": "Stores",
+      "transactions": "Transactions/day",
+      "uptime": "Uptime"
+    }
+  },
+  "features": {
+    "title": "Everything in one place",
+    "subtitle": "All modules you need to run your retail business",
+    "items": {
+      "pos": {
+        "title": "POS Terminal",
+        "desc": "Fast checkout — barcode, discounts, loyalty cards, receipt printing"
+      },
+      "inventory": {
+        "title": "Inventory Management",
+        "desc": "Real-time stock tracking with automated low-stock alerts"
+      },
+      "crm": {
+        "title": "Customer Base",
+        "desc": "Purchase history, loyalty points, customer segmentation"
+      },
+      "reports": {
+        "title": "Analytics & Reports",
+        "desc": "Daily, monthly P&L, branch comparison, PDF/Excel export"
+      },
+      "branches": {
+        "title": "Branch Network",
+        "desc": "Monitor and manage all branches from a single screen"
+      },
+      "suppliers": {
+        "title": "Suppliers",
+        "desc": "Stock receiving, debt tracking, price history"
+      }
+    }
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "Choose a plan that fits your business size",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "save": "save",
+    "popular": "Popular",
+    "plans": {
+      "start": {
+        "name": "Start",
+        "price": "19",
+        "desc": "For small stores",
+        "features": [
+          "1 branch",
+          "2 users",
+          "POS Terminal",
+          "Products & inventory",
+          "Basic reports"
+        ],
+        "cta": "Get started"
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "49",
+        "desc": "For growing businesses",
+        "features": [
+          "5 branches",
+          "10 users",
+          "All modules",
+          "CRM + loyalty system",
+          "Advanced reports",
+          "Supplier management",
+          "SMS notifications"
+        ],
+        "cta": "Choose Pro"
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "price": "Custom",
+        "desc": "For large networks",
+        "features": [
+          "Unlimited branches",
+          "Unlimited users",
+          "All Pro features",
+          "API integration",
+          "Custom configuration",
+          "24/7 support",
+          "Dedicated manager"
+        ],
+        "cta": "Contact us"
+      }
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "Do I need a credit card for the trial?",
+        "a": "No. The 14-day trial is completely free, no payment information required."
+      },
+      {
+        "q": "Does the system work without internet?",
+        "a": "Yes, the POS terminal works in offline mode and data syncs automatically when internet is restored."
+      },
+      {
+        "q": "Can I import existing data?",
+        "a": "Yes, you can import products, customers and prices from Excel or CSV files."
+      },
+      {
+        "q": "How many devices can it run on?",
+        "a": "The system is browser-based — it can run simultaneously on computers, tablets and phones."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Start today",
+    "subtitle": "14 days free, no credit card required",
+    "button": "Start for free"
+  },
+  "footer": {
+    "rights": "All rights reserved"
+  }
+}

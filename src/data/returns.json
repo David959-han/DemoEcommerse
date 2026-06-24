@@ -1,0 +1,10 @@
+{
+  "returns": [
+    { "id": "R-001", "date": "2025-06-23", "customer": "Alisher Karimov", "product": "Nike Air Max 270", "qty": 1, "amount": 890000, "reason": "O'lchami mos kelmadi", "status": "approved", "cashier": "Malika Y." },
+    { "id": "R-002", "date": "2025-06-22", "customer": "Gulnora Saidova", "product": "L'Oreal Revitalift krem", "qty": 2, "amount": 360000, "reason": "Allergik reaktsiya", "status": "approved", "cashier": "Jasur T." },
+    { "id": "R-003", "date": "2025-06-20", "customer": "Bobur Rahimov", "product": "Erkaklar ko'ylagi (M)", "qty": 1, "amount": 85000, "reason": "Nuqsonli mahsulot", "status": "approved", "cashier": "Malika Y." },
+    { "id": "R-004", "date": "2025-06-18", "customer": "Kamola Xolmatova", "product": "Adidas Superstar", "qty": 1, "amount": 650000, "reason": "Raqami katta", "status": "pending", "cashier": "Jasur T." },
+    { "id": "R-005", "date": "2025-06-15", "customer": "Jasur Toshmatov", "product": "Samsung Galaxy A55", "qty": 1, "amount": 4500000, "reason": "Texnik nosozlik", "status": "rejected", "cashier": "Malika Y." },
+    { "id": "R-006", "date": "2025-06-10", "customer": "Nilufar Hasanova", "product": "Qishki bosh kiyim", "qty": 3, "amount": 135000, "reason": "Mijoz fikrini o'zgartirdi", "status": "approved", "cashier": "Jasur T." }
+  ]
+}

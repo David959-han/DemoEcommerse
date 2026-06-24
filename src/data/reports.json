@@ -1,0 +1,45 @@
+{
+  "monthly_revenue": [
+    { "month": "Yan", "revenue": 12400000, "orders": 124, "returns": 8 },
+    { "month": "Fev", "revenue": 15800000, "orders": 158, "returns": 12 },
+    { "month": "Mar", "revenue": 18200000, "orders": 182, "returns": 9 },
+    { "month": "Apr", "revenue": 14600000, "orders": 146, "returns": 11 },
+    { "month": "May", "revenue": 22100000, "orders": 221, "returns": 15 },
+    { "month": "Iyn", "revenue": 19800000, "orders": 198, "returns": 10 },
+    { "month": "Iyl", "revenue": 25400000, "orders": 254, "returns": 18 },
+    { "month": "Avg", "revenue": 23700000, "orders": 237, "returns": 13 },
+    { "month": "Sen", "revenue": 21300000, "orders": 213, "returns": 9 },
+    { "month": "Okt", "revenue": 28900000, "orders": 289, "returns": 22 },
+    { "month": "Noy", "revenue": 32100000, "orders": 321, "returns": 19 },
+    { "month": "Dek", "revenue": 38400000, "orders": 384, "returns": 24 }
+  ],
+  "top_products": [
+    { "name": "iPhone 15 Pro", "category": "Elektronika", "qty": 48, "revenue": 7632000000 },
+    { "name": "Samsung Galaxy A55", "category": "Elektronika", "qty": 112, "revenue": 504000000 },
+    { "name": "Nike Air Max 270", "category": "Poyabzal", "qty": 89, "revenue": 79210000 },
+    { "name": "Dior Sauvage 100ml", "category": "Parfyumeriya", "qty": 145, "revenue": 123250000 },
+    { "name": "Erkaklar ko'ylagi", "category": "Kiyim", "qty": 312, "revenue": 26520000 }
+  ],
+  "by_category": [
+    { "name": "Elektronika", "revenue": 145000000, "pct": 38 },
+    { "name": "Parfyumeriya", "revenue": 76000000, "pct": 20 },
+    { "name": "Kiyim", "revenue": 54000000, "pct": 14 },
+    { "name": "Poyabzal", "revenue": 42000000, "pct": 11 },
+    { "name": "Kosmetika", "revenue": 30000000, "pct": 8 },
+    { "name": "Boshqa", "revenue": 34000000, "pct": 9 }
+  ],
+  "employees": [
+    { "name": "Malika Yusupova", "role": "Kassir", "orders": 312, "revenue": 94800000, "avg_check": 303846, "rating": 4.9 },
+    { "name": "Bobur Rahimov", "role": "Ombordor", "orders": 98, "revenue": 0, "avg_check": 0, "rating": 4.7 },
+    { "name": "Jasur Toshmatov", "role": "Kassir", "orders": 245, "revenue": 71400000, "avg_check": 291428, "rating": 4.5 },
+    { "name": "Nilufar Hasanova", "role": "Menejer", "orders": 178, "revenue": 58200000, "avg_check": 326966, "rating": 4.8 }
+  ],
+  "summary": {
+    "year": 2025,
+    "total_revenue": 272700000,
+    "total_orders": 2727,
+    "total_returns": 170,
+    "avg_check": 100000,
+    "growth_pct": 24.5
+  }
+}

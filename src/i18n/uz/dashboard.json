@@ -1,0 +1,19 @@
+{
+  "title": "Bosh sahifa",
+  "welcome": "Xush kelibsiz",
+  "stats": {
+    "revenue": "Bugungi daromad",
+    "orders": "Buyurtmalar",
+    "customers": "Yangi mijozlar",
+    "products_low": "Kam qolgan tovarlar"
+  },
+  "chart": {
+    "sales": "Savdo grafigi",
+    "week": "Haftalik",
+    "month": "Oylik"
+  },
+  "recent_orders": "Oxirgi buyurtmalar",
+  "top_products": "Top mahsulotlar",
+  "low_stock": "Kam qolgan tovarlar",
+  "activity": "Faoliyat"
+}

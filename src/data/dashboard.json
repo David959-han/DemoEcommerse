@@ -1,0 +1,36 @@
+{
+  "stats": {
+    "revenue": { "value": 87450000, "change": 12.4, "trend": "up" },
+    "orders": { "value": 1284, "change": 8.2, "trend": "up" },
+    "customers": { "value": 12340, "new_today": 45, "trend": "up" },
+    "low_stock": { "value": 3, "trend": "down" }
+  },
+  "sales_chart": [
+    { "day": "Dush", "revenue": 5200000, "orders": 142 },
+    { "day": "Sesh", "revenue": 6800000, "orders": 189 },
+    { "day": "Chor", "revenue": 4900000, "orders": 121 },
+    { "day": "Pay", "revenue": 8100000, "orders": 223 },
+    { "day": "Jum", "revenue": 9400000, "orders": 267 },
+    { "day": "Shan", "revenue": 11200000, "orders": 312 },
+    { "day": "Yak", "revenue": 7600000, "orders": 198 }
+  ],
+  "top_products": [
+    { "name": "Erkaklar ko'ylagi", "category": "Kiyim", "sales": 245, "revenue": 12250000, "color": "#f59e0b" },
+    { "name": "Samsung Galaxy", "category": "Elektronika", "sales": 89, "revenue": 44500000, "color": "#06b6d4" },
+    { "name": "Ayollar sumkasi", "category": "Aksessuar", "sales": 178, "revenue": 8900000, "color": "#a855f7" },
+    { "name": "Qishki bosh kiyim", "category": "Kiyim", "sales": 156, "revenue": 4680000, "color": "#22c55e" },
+    { "name": "Parfyumeriya seti", "category": "Kosmetika", "sales": 134, "revenue": 6700000, "color": "#ec4899" }
+  ],
+  "recent_orders": [
+    { "id": "ORD-4821", "customer": "Alisher Karimov", "items": 3, "total": 1250000, "status": "completed", "time": "2 daq oldin" },
+    { "id": "ORD-4820", "customer": "Malika Yusupova", "items": 1, "total": 890000, "status": "completed", "time": "8 daq oldin" },
+    { "id": "ORD-4819", "customer": "Bobur Rahimov", "items": 5, "total": 3400000, "status": "pending", "time": "15 daq oldin" },
+    { "id": "ORD-4818", "customer": "Gulnora Saidova", "items": 2, "total": 650000, "status": "completed", "time": "24 daq oldin" },
+    { "id": "ORD-4817", "customer": "Jasur Toshmatov", "items": 4, "total": 2100000, "status": "cancelled", "time": "41 daq oldin" }
+  ],
+  "low_stock_items": [
+    { "name": "Nike Air Max 270", "category": "Poyabzal", "stock": 2, "min_stock": 10, "color": "#ef4444" },
+    { "name": "iPhone 15 Pro", "category": "Elektronika", "stock": 1, "min_stock": 5, "color": "#ef4444" },
+    { "name": "Dior Sauvage 100ml", "category": "Parfyumeriya", "stock": 3, "min_stock": 8, "color": "#f97316" }
+  ]
+}

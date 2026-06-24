@@ -1,0 +1,8 @@
+{
+  "branches": [
+    { "id": "B001", "name": "Chilonzor filiali",      "address": "Chilonzor tumani, 14-kvartal, 7-uy",              "phone": "+998 71 234 56 78", "manager": "Nilufar Hasanova", "employees_count": 3, "monthly_revenue": 45000000, "status": "active",       "opened": "2021-06-10", "area_m2": 120 },
+    { "id": "B002", "name": "Yunusobod filiali",       "address": "Yunusobod tumani, 4-kvartal, 12-uy",              "phone": "+998 71 345 67 89", "manager": "Alisher Karimov",  "employees_count": 3, "monthly_revenue": 38000000, "status": "active",       "opened": "2022-02-14", "area_m2": 95  },
+    { "id": "B003", "name": "Mirzo Ulugbek filiali",   "address": "Mirzo Ulugbek tumani, Bunyodkor ko'ch., 5",       "phone": "+998 71 456 78 90", "manager": "Gulnora Saidova",  "employees_count": 3, "monthly_revenue": 28000000, "status": "active",       "opened": "2023-04-01", "area_m2": 80  },
+    { "id": "B004", "name": "Sergeli filiali",         "address": "Sergeli tumani, M. Qoshg'arov ko'ch., 22",        "phone": "+998 71 567 89 01", "manager": "—",                "employees_count": 0, "monthly_revenue": 0,        "status": "construction", "opened": null,         "area_m2": 150 }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Alisher Karimov",
+      "email": "director@yanchar.uz",
+      "password": "demo123",
+      "role": "director",
+      "avatar": "AK",
+      "branch_id": null,
+      "tenant_id": "yanchar-demo",
+      "store_name": "Yanchar Retail",
+      "redirect": "/dashboard"
+    },
+    {
+      "id": "2",
+      "name": "Malika Yusupova",
+      "email": "manager@yanchar.uz",
+      "password": "demo123",
+      "role": "manager",
+      "avatar": "MY",
+      "branch_id": "branch-001",
+      "branch_name": "Chilonzor filiali",
+      "tenant_id": "yanchar-demo",
+      "store_name": "Yanchar Retail",
+      "redirect": "/dashboard"
+    },
+    {
+      "id": "3",
+      "name": "Bobur Rahimov",
+      "email": "kassir@yanchar.uz",
+      "password": "demo123",
+      "role": "cashier",
+      "avatar": "BR",
+      "branch_id": "branch-001",
+      "branch_name": "Chilonzor filiali",
+      "tenant_id": "yanchar-demo",
+      "store_name": "Yanchar Retail",
+      "redirect": "/pos"
+    },
+    {
+      "id": "4",
+      "name": "Gulnora Saidova",
+      "email": "ombor@yanchar.uz",
+      "password": "demo123",
+      "role": "storekeeper",
+      "avatar": "GS",
+      "branch_id": "branch-001",
+      "branch_name": "Chilonzor filiali",
+      "tenant_id": "yanchar-demo",
+      "store_name": "Yanchar Retail",
+      "redirect": "/inventory"
+    }
+  ]
+}

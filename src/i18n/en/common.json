@@ -1,0 +1,87 @@
+{
+  "brand": {
+    "name": "Yanchar",
+    "tagline": "Mega Analytics System",
+    "fullName": "Yanchar Mega Tahlil"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "pos": "POS Terminal",
+    "products": "Products",
+    "inventory": "Inventory",
+    "customers": "Customers",
+    "employees": "Employees",
+    "branches": "Branches",
+    "suppliers": "Suppliers",
+    "purchases": "Purchases",
+    "returns": "Returns",
+    "reports": "Reports",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "actions": {
+    "add": "Add",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "import": "Import",
+    "print": "Print",
+    "close": "Close",
+    "confirm": "Confirm",
+    "back": "Back",
+    "view": "View",
+    "download": "Download",
+    "refresh": "Refresh",
+    "apply": "Apply",
+    "reset": "Reset"
+  },
+  "status": {
+    "active": "Active",
+    "inactive": "Inactive",
+    "pending": "Pending",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "loading": "Loading...",
+    "no_data": "No data found",
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning"
+  },
+  "currency": "UZS",
+  "currency_code": "UZS",
+  "pagination": {
+    "prev": "Previous",
+    "next": "Next",
+    "showing": "Showing",
+    "of": "of",
+    "results": "results",
+    "per_page": "Per page"
+  },
+  "time": {
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "this_week": "This week",
+    "this_month": "This month",
+    "custom": "Custom range"
+  },
+  "roles": {
+    "director": "Director",
+    "manager": "Manager",
+    "cashier": "Cashier",
+    "storekeeper": "Storekeeper"
+  },
+  "theme": {
+    "dark": "Dark",
+    "light": "Light",
+    "system": "System"
+  },
+  "language": {
+    "uz": "O'zbekcha",
+    "en": "English",
+    "ar": "العربية"
+  }
+}

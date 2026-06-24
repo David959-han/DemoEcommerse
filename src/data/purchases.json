@@ -1,0 +1,11 @@
+{
+  "purchases": [
+    { "id": "PO-001", "date": "2025-06-20", "supplier": "TechStore LLC", "supplier_id": "S001", "items": 5, "total": 18500000, "status": "delivered", "employee": "Gulnora S.", "note": "Samsung va iPhone partiyasi" },
+    { "id": "PO-002", "date": "2025-06-18", "supplier": "Fashion World", "supplier_id": "S002", "items": 24, "total": 6800000, "status": "delivered", "employee": "Bobur R.", "note": "Yozgi kiyimlar" },
+    { "id": "PO-003", "date": "2025-06-15", "supplier": "Nike Uzbekistan", "supplier_id": "S003", "items": 12, "total": 9200000, "status": "delivered", "employee": "Gulnora S.", "note": "Air Max va Superstar" },
+    { "id": "PO-004", "date": "2025-06-22", "supplier": "Parfum Palace", "supplier_id": "S004", "items": 8, "total": 4100000, "status": "pending", "employee": "Zulfiya N.", "note": "Dior va Chanel to'ldirish" },
+    { "id": "PO-005", "date": "2025-06-23", "supplier": "TechStore LLC", "supplier_id": "S001", "items": 3, "total": 47700000, "status": "in_transit", "employee": "Gulnora S.", "note": "iPhone 15 Pro (3 dona)" },
+    { "id": "PO-006", "date": "2025-06-12", "supplier": "Food Import Co.", "supplier_id": "S005", "items": 50, "total": 1200000, "status": "delivered", "employee": "Bobur R.", "note": "Ichimliklar" },
+    { "id": "PO-007", "date": "2025-06-08", "supplier": "Fashion World", "supplier_id": "S002", "items": 15, "total": 3400000, "status": "cancelled", "employee": "Zulfiya N.", "note": "Bekor qilindi — sifat muammosi" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "suppliers": [
+    { "id": "S001", "name": "TechStore LLC", "contact": "Akbar Nazarov", "phone": "+998 71 100 10 01", "email": "info@techstore.uz", "address": "Toshkent sh., Beruniy ko'ch., 14", "categories": ["Elektronika"], "products_count": 48, "last_delivery": "2025-06-20", "total_purchases": 145000000, "status": "active", "rating": 4.8 },
+    { "id": "S002", "name": "Fashion World", "contact": "Mohira Xoliqova", "phone": "+998 71 200 20 02", "email": "fashion@world.uz", "address": "Toshkent sh., Yunusobod, 7-kvartal", "categories": ["Kiyim", "Aksessuar"], "products_count": 312, "last_delivery": "2025-06-18", "total_purchases": 89000000, "status": "active", "rating": 4.5 },
+    { "id": "S003", "name": "Nike Uzbekistan", "contact": "Doniyor Ergashev", "phone": "+998 71 300 30 03", "email": "nike@uz.com", "address": "Toshkent sh., Chilonzor, Beshyog'och", "categories": ["Poyabzal", "Sport"], "products_count": 89, "last_delivery": "2025-06-15", "total_purchases": 67000000, "status": "active", "rating": 4.9 },
+    { "id": "S004", "name": "Parfum Palace", "contact": "Shahnoza Umarova", "phone": "+998 71 400 40 04", "email": "parfum@palace.uz", "address": "Toshkent sh., Mirzo Ulugbek", "categories": ["Parfyumeriya", "Kosmetika"], "products_count": 156, "last_delivery": "2025-06-10", "total_purchases": 54000000, "status": "active", "rating": 4.7 },
+    { "id": "S005", "name": "Food Import Co.", "contact": "Bahodir Qodirov", "phone": "+998 71 500 50 05", "email": "food@import.uz", "address": "Toshkent sh., Sergeli tumani", "categories": ["Oziq-ovqat"], "products_count": 200, "last_delivery": "2025-05-28", "total_purchases": 23000000, "status": "inactive", "rating": 3.9 }
+  ]
+}

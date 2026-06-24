@@ -1,0 +1,19 @@
+{
+  "title": "Dashboard",
+  "welcome": "Welcome back",
+  "stats": {
+    "revenue": "Today's revenue",
+    "orders": "Orders",
+    "customers": "New customers",
+    "products_low": "Low stock items"
+  },
+  "chart": {
+    "sales": "Sales chart",
+    "week": "Weekly",
+    "month": "Monthly"
+  },
+  "recent_orders": "Recent orders",
+  "top_products": "Top products",
+  "low_stock": "Low stock",
+  "activity": "Activity"
+}

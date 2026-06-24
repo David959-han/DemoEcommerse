@@ -1,0 +1,87 @@
+{
+  "brand": {
+    "name": "يانتشار",
+    "tagline": "نظام التحليل الضخم",
+    "fullName": "يانتشار ميغا تحليل"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "pos": "نقطة البيع",
+    "products": "المنتجات",
+    "inventory": "المخزون",
+    "customers": "العملاء",
+    "employees": "الموظفون",
+    "branches": "الفروع",
+    "suppliers": "الموردون",
+    "purchases": "المشتريات",
+    "returns": "المرتجعات",
+    "reports": "التقارير",
+    "settings": "الإعدادات",
+    "logout": "تسجيل الخروج"
+  },
+  "actions": {
+    "add": "إضافة",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "search": "بحث",
+    "filter": "تصفية",
+    "export": "تصدير",
+    "import": "استيراد",
+    "print": "طباعة",
+    "close": "إغلاق",
+    "confirm": "تأكيد",
+    "back": "رجوع",
+    "view": "عرض",
+    "download": "تنزيل",
+    "refresh": "تحديث",
+    "apply": "تطبيق",
+    "reset": "إعادة تعيين"
+  },
+  "status": {
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "pending": "معلق",
+    "completed": "مكتمل",
+    "cancelled": "ملغى",
+    "loading": "جارٍ التحميل...",
+    "no_data": "لا توجد بيانات",
+    "success": "نجاح",
+    "error": "خطأ",
+    "warning": "تحذير"
+  },
+  "currency": "سوم أوزبكي",
+  "currency_code": "UZS",
+  "pagination": {
+    "prev": "السابق",
+    "next": "التالي",
+    "showing": "عرض",
+    "of": "من",
+    "results": "نتيجة",
+    "per_page": "في الصفحة"
+  },
+  "time": {
+    "today": "اليوم",
+    "yesterday": "أمس",
+    "this_week": "هذا الأسبوع",
+    "this_month": "هذا الشهر",
+    "custom": "نطاق مخصص"
+  },
+  "roles": {
+    "director": "المدير",
+    "manager": "المشرف",
+    "cashier": "أمين الصندوق",
+    "storekeeper": "أمين المخزن"
+  },
+  "theme": {
+    "dark": "داكن",
+    "light": "فاتح",
+    "system": "النظام"
+  },
+  "language": {
+    "uz": "O'zbekcha",
+    "en": "English",
+    "ar": "العربية"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "hero": {
+    "badge": "Yangi avlod do'kon tizimi",
+    "headline": "Do'koningizni raqamli boshqaring",
+    "headline_accent": "Bir tizimda",
+    "subheadline": "Kassa, ombor, mijozlar, hisobotlar — hammasi bitta platformada. Daftardan zamonaviy tizimga o'ting.",
+    "cta_primary": "14 kunlik bepul sinov",
+    "cta_secondary": "Demo ko'rish",
+    "stats": {
+      "stores": "Do'kon",
+      "transactions": "Tranzaksiya/kun",
+      "uptime": "Ishlash vaqti"
+    }
+  },
+  "features": {
+    "title": "Hamma narsa bir joyda",
+    "subtitle": "Retail biznesingizni boshqarish uchun kerakli barcha modullar",
+    "items": {
+      "pos": {
+        "title": "POS Terminal",
+        "desc": "Tezkor kassa — barcode, chegirma, bonus karta, chek chiqarish"
+      },
+      "inventory": {
+        "title": "Ombor boshqaruvi",
+        "desc": "Real-time tovar hisobi, kam qolgan tovarlar uchun avtomatik ogohlantirish"
+      },
+      "crm": {
+        "title": "Mijozlar bazasi",
+        "desc": "Xarid tarixi, bonus ball tizimi, mijoz segmentatsiyasi"
+      },
+      "reports": {
+        "title": "Tahlil va hisobotlar",
+        "desc": "Kunlik, oylik P&L, filial solishtirma, eksport PDF/Excel"
+      },
+      "branches": {
+        "title": "Filiallar tarmog'i",
+        "desc": "Barcha filiallarni bitta ekranda kuzating va boshqaring"
+      },
+      "suppliers": {
+        "title": "Yetkazib beruvchilar",
+        "desc": "Tovar kirim, qarz hisobi, narx tarixi"
+      }
+    }
+  },
+  "pricing": {
+    "title": "Narxlar",
+    "subtitle": "Loyihangiz hajmiga mos tarif tanlang",
+    "monthly": "Oylik",
+    "yearly": "Yillik",
+    "save": "tejash",
+    "popular": "Mashhur",
+    "plans": {
+      "start": {
+        "name": "Start",
+        "price": "199 000",
+        "desc": "Kichik do'konlar uchun",
+        "features": [
+          "1 filial",
+          "2 foydalanuvchi",
+          "POS Terminal",
+          "Mahsulotlar va ombor",
+          "Asosiy hisobotlar"
+        ],
+        "cta": "Boshlash"
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "499 000",
+        "desc": "O'rta biznes uchun",
+        "features": [
+          "5 filial",
+          "10 foydalanuvchi",
+          "Barcha modullar",
+          "Mijozlar CRM + bonus",
+          "Kengaytirilgan hisobotlar",
+          "Yetkazib beruvchilar",
+          "SMS bildirishnomalar"
+        ],
+        "cta": "Pro ni tanlash"
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "price": "Muzokarali",
+        "desc": "Katta tarmoqlar uchun",
+        "features": [
+          "Cheksiz filiallar",
+          "Cheksiz foydalanuvchilar",
+          "Barcha Pro imkoniyatlar",
+          "API integratsiya",
+          "Maxsus sozlamalar",
+          "24/7 qo'llab-quvvatlash",
+          "Shaxsiy menejer"
+        ],
+        "cta": "Bog'lanish"
+      }
+    }
+  },
+  "faq": {
+    "title": "Ko'p so'raladigan savollar",
+    "items": [
+      {
+        "q": "Sinov davrida kredit karta kerakmi?",
+        "a": "Yo'q. 14 kunlik sinov davri mutlaqo bepul, hech qanday to'lov ma'lumoti talab qilinmaydi."
+      },
+      {
+        "q": "Internet bo'lmasa tizim ishlaydi mi?",
+        "a": "Ha, POS terminal offline rejimda ishlaydi va internet tiklanganda ma'lumotlar avtomatik sinxronlanadi."
+      },
+      {
+        "q": "Mavjud ma'lumotlarni import qilib bo'ladimi?",
+        "a": "Ha, Excel yoki CSV fayldan mahsulotlar, mijozlar va narxlarni bir marta import qilish mumkin."
+      },
+      {
+        "q": "Nechta qurilmada ishlaydi?",
+        "a": "Tizim brauzer asosida ishlaydi — kompyuter, planshet va telefonda bir vaqtda ishlashi mumkin."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Bugun boshlab ko'ring",
+    "subtitle": "14 kun bepul, kredit karta shart emas",
+    "button": "Bepul boshlash"
+  },
+  "footer": {
+    "rights": "Barcha huquqlar himoyalangan"
+  }
+}

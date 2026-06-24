@@ -1,0 +1,23 @@
+{
+  "_comment": "Barcha ochiq manba rasm linklari. Unsplash va UI Avatars bepul.",
+  "hero": {
+    "bg_dark_tech": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1400&q=80",
+    "retail_store": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80",
+    "dashboard_preview": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=80"
+  },
+  "testimonials": {
+    "avatar_1": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80",
+    "avatar_2": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80",
+    "avatar_3": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&q=80",
+    "avatar_fallback": "https://ui-avatars.com/api/?background=f59e0b&color=000&size=100&name="
+  },
+  "brands": {
+    "note": "Logo uchun text + icon ishlatiladi, rasm kerak emas"
+  },
+  "products": {
+    "clothing": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=200&q=80",
+    "electronics": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=200&q=80",
+    "grocery": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=200&q=80",
+    "cosmetics": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=200&q=80"
+  }
+}

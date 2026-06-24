@@ -1,0 +1,16 @@
+{
+  "summary": {
+    "total_items": 15,
+    "total_stock": 683,
+    "low_stock_count": 3,
+    "out_of_stock": 1,
+    "incoming_today": 2
+  },
+  "history": [
+    { "id": "H001", "product_id": "P001", "product_name": "Erkaklar ko'ylagi (M)", "type": "in", "qty": 50, "note": "Yangi partiya", "user": "Gulnora S.", "date": "2025-06-20" },
+    { "id": "H002", "product_id": "P003", "product_name": "Nike Air Max 270", "type": "out", "qty": 8, "note": "Savdo", "user": "Bobur R.", "date": "2025-06-21" },
+    { "id": "H003", "product_id": "P005", "product_name": "Samsung Galaxy A55", "type": "in", "qty": 5, "note": "Yetkazib beruvchi: TechStore", "user": "Gulnora S.", "date": "2025-06-22" },
+    { "id": "H004", "product_id": "P015", "product_name": "Coca-Cola 2L", "type": "in", "qty": 100, "note": "Haftalik to'ldirish", "user": "Gulnora S.", "date": "2025-06-22" },
+    { "id": "H005", "product_id": "P013", "product_name": "Futbol to'pi", "type": "out", "qty": 10, "note": "Savdo + inventar", "user": "Bobur R.", "date": "2025-06-23" }
+  ]
+}

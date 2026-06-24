@@ -1,0 +1,52 @@
+{
+  "categories": ["Kiyim", "Poyabzal", "Elektronika", "Kosmetika", "Oziq-ovqat", "Aksessuar", "Sport", "Parfyumeriya"],
+  "products": [
+    { "id": "P001", "name": "Erkaklar ko'ylagi (M)", "category": "Kiyim", "price": 85000, "cost": 45000, "stock": 124, "min_stock": 20, "status": "active", "barcode": "4600001", "photo": "photo-1596755094514-f87e34085b2c" },
+    { "id": "P002", "name": "Ayollar yubkasi (S/M)", "category": "Kiyim", "price": 120000, "cost": 65000, "stock": 67, "min_stock": 15, "status": "active", "barcode": "4600002", "photo": "photo-1583496661160-fb5218c9d5e6" },
+    { "id": "P003", "name": "Jinsi shim (L)", "category": "Kiyim", "price": 145000, "cost": 80000, "stock": 88, "min_stock": 20, "status": "active", "barcode": "4600003", "photo": "photo-1542272604-787c3835535d" },
+    { "id": "P004", "name": "Qishki kurtka (XL)", "category": "Kiyim", "price": 380000, "cost": 210000, "stock": 34, "min_stock": 10, "status": "active", "barcode": "4600004", "photo": "photo-1539533113208-f193bbee3a40" },
+    { "id": "P005", "name": "Bolalar kostyumi (5-7 yosh)", "category": "Kiyim", "price": 95000, "cost": 52000, "stock": 41, "min_stock": 12, "status": "active", "barcode": "4600005", "photo": "photo-1519238263530-99bdd11df2ea" },
+
+    { "id": "P006", "name": "Nike Air Max 270", "category": "Poyabzal", "price": 890000, "cost": 550000, "stock": 12, "min_stock": 10, "status": "active", "barcode": "4600006", "photo": "photo-1542291026-7eec264c27ff" },
+    { "id": "P007", "name": "Adidas Superstar (40-44)", "category": "Poyabzal", "price": 650000, "cost": 400000, "stock": 18, "min_stock": 8, "status": "active", "barcode": "4600007", "photo": "photo-1587563871167-1ee9c731aefb" },
+    { "id": "P008", "name": "Converse All Star (37-42)", "category": "Poyabzal", "price": 480000, "cost": 290000, "stock": 25, "min_stock": 8, "status": "active", "barcode": "4600008", "photo": "photo-1595950653106-6c9ebd614d3a" },
+    { "id": "P009", "name": "Ayollar tufli (36-39)", "category": "Poyabzal", "price": 220000, "cost": 120000, "stock": 30, "min_stock": 10, "status": "active", "barcode": "4600009", "photo": "photo-1543163521-1bf539c55dd2" },
+    { "id": "P010", "name": "Bola krossovkasi (32-36)", "category": "Poyabzal", "price": 185000, "cost": 100000, "stock": 22, "min_stock": 8, "status": "active", "barcode": "4600010", "photo": "photo-1518002171953-a080ee817e1f" },
+
+    { "id": "P011", "name": "Samsung Galaxy A55", "category": "Elektronika", "price": 4500000, "cost": 3800000, "stock": 8, "min_stock": 3, "status": "active", "barcode": "4600011", "photo": "photo-1610945265064-0e34e5519bbf" },
+    { "id": "P012", "name": "iPhone 15 Pro 256GB", "category": "Elektronika", "price": 15900000, "cost": 13000000, "stock": 5, "min_stock": 3, "status": "active", "barcode": "4600012", "photo": "photo-1592750475338-74b7b21085ab" },
+    { "id": "P013", "name": "AirPods Pro (2-avlod)", "category": "Elektronika", "price": 2100000, "cost": 1700000, "stock": 11, "min_stock": 3, "status": "active", "barcode": "4600013", "photo": "photo-1572635196237-14b3f281503f" },
+    { "id": "P014", "name": "Samsung Galaxy Tab A9", "category": "Elektronika", "price": 3200000, "cost": 2600000, "stock": 6, "min_stock": 3, "status": "active", "barcode": "4600014", "photo": "photo-1544244015-0df4b3ffc6b0" },
+    { "id": "P015", "name": "Realme C55 128GB", "category": "Elektronika", "price": 1850000, "cost": 1500000, "stock": 14, "min_stock": 5, "status": "active", "barcode": "4600015", "photo": "photo-1580910051074-3eb694886505" },
+
+    { "id": "P016", "name": "L'Oreal Revitalift krem", "category": "Kosmetika", "price": 180000, "cost": 90000, "stock": 45, "min_stock": 10, "status": "active", "barcode": "4600016", "photo": "photo-1556228578-8c89e6adf883" },
+    { "id": "P017", "name": "MAC Studio Foundation", "category": "Kosmetika", "price": 320000, "cost": 180000, "stock": 31, "min_stock": 8, "status": "active", "barcode": "4600017", "photo": "photo-1596462502278-27bfdc403348" },
+    { "id": "P018", "name": "Nivea Day Cream 200ml", "category": "Kosmetika", "price": 45000, "cost": 22000, "stock": 78, "min_stock": 15, "status": "active", "barcode": "4600018", "photo": "photo-1570194065650-d99fb4bedf0a" },
+    { "id": "P019", "name": "Maybelline Sky High Mascara", "category": "Kosmetika", "price": 85000, "cost": 45000, "stock": 52, "min_stock": 10, "status": "active", "barcode": "4600019", "photo": "photo-1631730359585-a4f5499f5fed" },
+    { "id": "P020", "name": "NYX Lip Gloss Set", "category": "Kosmetika", "price": 65000, "cost": 35000, "stock": 40, "min_stock": 10, "status": "active", "barcode": "4600020", "photo": "photo-1599305090598-fe179d501227" },
+
+    { "id": "P021", "name": "Coca-Cola 2L", "category": "Oziq-ovqat", "price": 15000, "cost": 9000, "stock": 200, "min_stock": 50, "status": "active", "barcode": "4600021", "photo": "photo-1554866585-cd94860890b7" },
+    { "id": "P022", "name": "Lay's Chips 150g", "category": "Oziq-ovqat", "price": 12000, "cost": 7000, "stock": 150, "min_stock": 40, "status": "active", "barcode": "4600022", "photo": "photo-1566478989037-eec170784d0b" },
+    { "id": "P023", "name": "Snickers 50g", "category": "Oziq-ovqat", "price": 8000, "cost": 5000, "stock": 180, "min_stock": 50, "status": "active", "barcode": "4600023", "photo": "photo-1527515637462-cff94eecc1ac" },
+    { "id": "P024", "name": "Lipton Choy (25 paket)", "category": "Oziq-ovqat", "price": 18000, "cost": 10000, "stock": 120, "min_stock": 30, "status": "active", "barcode": "4600024", "photo": "photo-1556679343-c7306c1976bc" },
+    { "id": "P025", "name": "Lipioshka non", "category": "Oziq-ovqat", "price": 6000, "cost": 3500, "stock": 85, "min_stock": 20, "status": "active", "barcode": "4600025", "photo": "photo-1509440159596-0249088772ff" },
+
+    { "id": "P026", "name": "Qishki bosh kiyim", "category": "Aksessuar", "price": 45000, "cost": 20000, "stock": 89, "min_stock": 15, "status": "active", "barcode": "4600026", "photo": "photo-1576871337622-98d48d1cf531" },
+    { "id": "P027", "name": "Teri sumkasi (jigarrang)", "category": "Aksessuar", "price": 380000, "cost": 200000, "stock": 23, "min_stock": 5, "status": "active", "barcode": "4600027", "photo": "photo-1548036328-c9fa89d128fa" },
+    { "id": "P028", "name": "Erkaklar teri kamari", "category": "Aksessuar", "price": 95000, "cost": 50000, "stock": 55, "min_stock": 10, "status": "active", "barcode": "4600028", "photo": "photo-1603252109303-2751441dd157" },
+    { "id": "P029", "name": "Ayollar soati (Casio)", "category": "Aksessuar", "price": 450000, "cost": 260000, "stock": 14, "min_stock": 5, "status": "active", "barcode": "4600029", "photo": "photo-1523275335684-37898b6baf30" },
+    { "id": "P030", "name": "Ipak sharf (60x160cm)", "category": "Aksessuar", "price": 75000, "cost": 40000, "stock": 37, "min_stock": 8, "status": "active", "barcode": "4600030", "photo": "photo-1520903920243-00d872a2d1c9" },
+
+    { "id": "P031", "name": "Futbol to'pi (5-razm)", "category": "Sport", "price": 95000, "cost": 55000, "stock": 32, "min_stock": 10, "status": "active", "barcode": "4600031", "photo": "photo-1551958219-acbc595d5c0e" },
+    { "id": "P032", "name": "Nike sport shim (L)", "category": "Sport", "price": 145000, "cost": 80000, "stock": 56, "min_stock": 12, "status": "active", "barcode": "4600032", "photo": "photo-1538805060514-97d9cc17730c" },
+    { "id": "P033", "name": "Adidas sport kiyim to'plami", "category": "Sport", "price": 285000, "cost": 160000, "stock": 18, "min_stock": 6, "status": "active", "barcode": "4600033", "photo": "photo-1556906918-2b7aab434d31" },
+    { "id": "P034", "name": "Yoga mati (6mm)", "category": "Sport", "price": 120000, "cost": 65000, "stock": 24, "min_stock": 5, "status": "active", "barcode": "4600034", "photo": "photo-1601925228990-c81b8a88c10e" },
+    { "id": "P035", "name": "Whey Protein 1kg (Shokolad)", "category": "Sport", "price": 320000, "cost": 200000, "stock": 15, "min_stock": 5, "status": "active", "barcode": "4600035", "photo": "photo-1593095948071-474c5cc2989d" },
+
+    { "id": "P036", "name": "Dior Sauvage 100ml", "category": "Parfyumeriya", "price": 850000, "cost": 500000, "stock": 12, "min_stock": 5, "status": "active", "barcode": "4600036", "photo": "photo-1541643600914-78b084683702" },
+    { "id": "P037", "name": "Chanel No.5 50ml", "category": "Parfyumeriya", "price": 1200000, "cost": 750000, "stock": 8, "min_stock": 3, "status": "active", "barcode": "4600037", "photo": "photo-1528740561666-dc2479dc08ab" },
+    { "id": "P038", "name": "Versace Eros 100ml", "category": "Parfyumeriya", "price": 720000, "cost": 430000, "stock": 10, "min_stock": 4, "status": "active", "barcode": "4600038", "photo": "photo-1547887538-047c4d5e63b4" },
+    { "id": "P039", "name": "Gucci Flora 50ml", "category": "Parfyumeriya", "price": 680000, "cost": 400000, "stock": 7, "min_stock": 3, "status": "active", "barcode": "4600039", "photo": "photo-1587017539504-67cfbddac569" },
+    { "id": "P040", "name": "Hugo Boss Bottled 75ml", "category": "Parfyumeriya", "price": 490000, "cost": 280000, "stock": 13, "min_stock": 4, "status": "active", "barcode": "4600040", "photo": "photo-1527799820374-dcf8d9d4a388" }
+  ]
+}

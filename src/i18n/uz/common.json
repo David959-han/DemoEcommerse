@@ -1,0 +1,87 @@
+{
+  "brand": {
+    "name": "Yanchar",
+    "tagline": "Mega Tahlil Tizimi",
+    "fullName": "Yanchar Mega Tahlil"
+  },
+  "nav": {
+    "dashboard": "Bosh sahifa",
+    "pos": "Kassa",
+    "products": "Mahsulotlar",
+    "inventory": "Ombor",
+    "customers": "Mijozlar",
+    "employees": "Xodimlar",
+    "branches": "Filiallar",
+    "suppliers": "Yetkazib beruvchilar",
+    "purchases": "Xaridlar",
+    "returns": "Qaytarishlar",
+    "reports": "Hisobotlar",
+    "settings": "Sozlamalar",
+    "logout": "Chiqish"
+  },
+  "actions": {
+    "add": "Qo'shish",
+    "edit": "Tahrirlash",
+    "delete": "O'chirish",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "search": "Qidirish",
+    "filter": "Filtrlash",
+    "export": "Eksport",
+    "import": "Import",
+    "print": "Chop etish",
+    "close": "Yopish",
+    "confirm": "Tasdiqlash",
+    "back": "Orqaga",
+    "view": "Ko'rish",
+    "download": "Yuklash",
+    "refresh": "Yangilash",
+    "apply": "Qo'llash",
+    "reset": "Tozalash"
+  },
+  "status": {
+    "active": "Faol",
+    "inactive": "Nofaol",
+    "pending": "Kutilmoqda",
+    "completed": "Bajarildi",
+    "cancelled": "Bekor qilindi",
+    "loading": "Yuklanmoqda...",
+    "no_data": "Ma'lumot topilmadi",
+    "success": "Muvaffaqiyatli",
+    "error": "Xatolik",
+    "warning": "Ogohlantirish"
+  },
+  "currency": "so'm",
+  "currency_code": "UZS",
+  "pagination": {
+    "prev": "Oldingi",
+    "next": "Keyingi",
+    "showing": "Ko'rsatilmoqda",
+    "of": "dan",
+    "results": "natija",
+    "per_page": "Sahifada"
+  },
+  "time": {
+    "today": "Bugun",
+    "yesterday": "Kecha",
+    "this_week": "Bu hafta",
+    "this_month": "Bu oy",
+    "custom": "Boshqa sana"
+  },
+  "roles": {
+    "director": "Direktor",
+    "manager": "Menejer",
+    "cashier": "Kassir",
+    "storekeeper": "Omborchi"
+  },
+  "theme": {
+    "dark": "Qora",
+    "light": "Oq",
+    "system": "Tizim"
+  },
+  "language": {
+    "uz": "O'zbekcha",
+    "en": "English",
+    "ar": "العربية"
+  }
+}

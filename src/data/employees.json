@@ -1,0 +1,13 @@
+{
+  "employees": [
+    { "id": "E001", "name": "Malika Yusupova",   "phone": "+998 91 234 56 78", "email": "malika@yanchar.uz",   "role": "cashier",     "branch": "Chilonzor filiali",      "branch_id": "B001", "salary": 3500000, "hire_date": "2023-03-15", "status": "active",   "avatar": "MY" },
+    { "id": "E002", "name": "Bobur Rahimov",      "phone": "+998 93 345 67 89", "email": "bobur@yanchar.uz",    "role": "storekeeper", "branch": "Yunusobod filiali",      "branch_id": "B002", "salary": 3000000, "hire_date": "2022-11-01", "status": "active",   "avatar": "BR" },
+    { "id": "E003", "name": "Jasur Toshmatov",    "phone": "+998 95 567 89 01", "email": "jasur@yanchar.uz",    "role": "cashier",     "branch": "Mirzo Ulugbek filiali",  "branch_id": "B003", "salary": 3200000, "hire_date": "2024-01-20", "status": "active",   "avatar": "JT" },
+    { "id": "E004", "name": "Nilufar Hasanova",   "phone": "+998 97 678 90 12", "email": "nilufar@yanchar.uz",  "role": "manager",     "branch": "Chilonzor filiali",      "branch_id": "B001", "salary": 6000000, "hire_date": "2021-06-10", "status": "active",   "avatar": "NH" },
+    { "id": "E005", "name": "Sardor Mirzayev",    "phone": "+998 99 789 01 23", "email": "sardor@yanchar.uz",   "role": "cashier",     "branch": "Yunusobod filiali",      "branch_id": "B002", "salary": 3400000, "hire_date": "2023-09-05", "status": "active",   "avatar": "SM" },
+    { "id": "E006", "name": "Zulfiya Normatova",  "phone": "+998 90 890 12 34", "email": "zulfiya@yanchar.uz",  "role": "storekeeper", "branch": "Mirzo Ulugbek filiali",  "branch_id": "B003", "salary": 2900000, "hire_date": "2024-03-01", "status": "active",   "avatar": "ZN" },
+    { "id": "E007", "name": "Husan Qodirov",      "phone": "+998 91 112 23 34", "email": "husan@yanchar.uz",    "role": "storekeeper", "branch": "Chilonzor filiali",      "branch_id": "B001", "salary": 3100000, "hire_date": "2023-07-10", "status": "active",   "avatar": "HQ" },
+    { "id": "E008", "name": "Alisher Karimov",    "phone": "+998 93 223 34 45", "email": "alisher@yanchar.uz",  "role": "manager",     "branch": "Yunusobod filiali",      "branch_id": "B002", "salary": 5800000, "hire_date": "2022-02-14", "status": "active",   "avatar": "AK" },
+    { "id": "E009", "name": "Gulnora Saidova",    "phone": "+998 95 334 45 56", "email": "gulnora@yanchar.uz",  "role": "manager",     "branch": "Mirzo Ulugbek filiali",  "branch_id": "B003", "salary": 5500000, "hire_date": "2023-04-01", "status": "active",   "avatar": "GS" }
+  ]
+}
